@@ -1,0 +1,110 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --parchment: #faf3e6;
+    --cream-card: #fbf5ea;
+    --maroon: #7a1c2a;
+    --maroon-deep: #5e111d;
+    --gold: #b88a44;
+    --gold-bright: #d49b35;
+    --saffron: #e67e22;
+    --sage: #8e9b84;
+    --rose: #c98a8e;
+    --ink: #3c2620;
+  }
+
+  html,
+  body {
+    margin: 0;
+    padding: 0;
+    background: var(--parchment);
+    color: var(--ink);
+    font-family: "Cormorant Garamond", Georgia, serif;
+    overflow-x: clip;
+  }
+}
+
+.font-script {
+  font-family: "Great Vibes", cursive;
+}
+
+.font-playfair {
+  font-family: "Playfair Display", Georgia, serif;
+}
+
+.font-garamond {
+  font-family: "Cormorant Garamond", Georgia, serif;
+}
+
+.font-ui {
+  font-family: "Montserrat", system-ui, sans-serif;
+}
+
+.font-devanagari {
+  font-family: "Tiro Devanagari Hindi", serif;
+}
+
+.font-mukta {
+  font-family: "Mukta", sans-serif;
+}
+
+.parchment-bg {
+  background-color: #faf3e6;
+  background-image:
+    radial-gradient(circle at 20% 20%, rgba(184, 138, 68, 0.08), transparent 48%),
+    radial-gradient(circle at 82% 75%, rgba(201, 138, 142, 0.1), transparent 50%),
+    radial-gradient(circle at 50% 50%, rgba(255, 252, 245, 0.65), transparent 72%);
+}
+
+.haveli-tile-floor {
+  background-color: #6e2b32;
+  background-image:
+    radial-gradient(circle at 50% 50%, rgba(245, 233, 211, 0.85) 0 4px, transparent 5px),
+    linear-gradient(45deg, rgba(245, 233, 211, 0.16) 25%, transparent 25%, transparent 75%, rgba(245, 233, 211, 0.16) 75%),
+    linear-gradient(-45deg, rgba(245, 233, 211, 0.16) 25%, transparent 25%, transparent 75%, rgba(245, 233, 211, 0.16) 75%);
+  background-size: 36px 36px;
+}
+
+.carved-arch-frame {
+  border: 6px solid #5a3828;
+  box-shadow:
+    inset 0 0 0 2px #b88a44,
+    0 14px 32px rgba(60, 38, 32, 0.24);
+}
+
+.hanging-sway {
+  transform-origin: top center;
+  animation: sway 5.5s ease-in-out infinite;
+}
+
+@keyframes sway {
+  0%,
+  100% {
+    transform: rotate(-1.4deg);
+  }
+  50% {
+    transform: rotate(1.4deg);
+  }
+}
+
+.petal-float {
+  animation: petal-fall 9s linear infinite;
+}
+
+@keyframes petal-fall {
+  0% {
+    transform: translateY(-10vh) rotate(0deg);
+    opacity: 0;
+  }
+  15% {
+    opacity: 0.85;
+  }
+  85% {
+    opacity: 0.85;
+  }
+  100% {
+    transform: translateY(105vh) rotate(220deg);
+    opacity: 0;
+  }
+}
