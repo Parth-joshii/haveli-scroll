@@ -1,25 +1,29 @@
 import { useEffect, useRef, useState, type FormEvent } from "react";
 import { Calendar, Heart, MapPin, MessageCircle, Pause, Phone, Play, RotateCcw, X } from "lucide-react";
-import ganeshaImg from "./assets/ganesha.jpg";
-import streetImg from "./assets/street.jpg";
-import roomImg from "./assets/room.jpg";
-import brideImg from "./assets/bride.jpg";
-import groomImg from "./assets/groom.jpg";
-import hallImg from "./assets/hall.jpg";
-import mandapImg from "./assets/mandap.jpg";
-import mChaiImg from "./assets/m-chai.jpg";
-import mHawaMahalImg from "./assets/m-hawamahal.jpg";
-import mScooterImg from "./assets/m-scooter.jpg";
-import mKitesImg from "./assets/m-kites.jpg";
+import ganeshaImg from "./assets/invitima/ganesha.webp";
+import streetImg from "./assets/invitima/street.webp";
+import roomImg from "./assets/invitima/room.webp";
+import brideImg from "./assets/invitima/bride.webp";
+import groomImg from "./assets/invitima/groom.webp";
+import hallImg from "./assets/invitima/hall.webp";
+import mandapImg from "./assets/invitima/mandap.webp";
+import g1Img from "./assets/invitima/gallery/g1.webp";
+import g2Img from "./assets/invitima/gallery/g2.webp";
+import g3Img from "./assets/invitima/gallery/g3.webp";
+import g4Img from "./assets/invitima/gallery/g4.webp";
+import g5Img from "./assets/invitima/gallery/g5.webp";
+import g6Img from "./assets/invitima/gallery/g6.webp";
 import { weddingData, type Side, type WishItem } from "./data/wedding";
 import { FloralVineBorder, GoldDivider, MarigoldGarlandRow } from "./components/Ornamental";
 import { ScratchDateCard } from "./components/ScratchDateCard";
 
 const MEMORIES = [
-  { img: mChaiImg, caption: "Our first chai", rot: "-3deg" },
-  { img: mHawaMahalImg, caption: "Lake-side magic", rot: "2.5deg" },
-  { img: mScooterImg, caption: "Golden hour", rot: "-2deg" },
-  { img: mKitesImg, caption: "Forever starts here", rot: "3deg" },
+  { img: g1Img, caption: "Our first chai", rot: "-3deg" },
+  { img: g2Img, caption: "Pink City walks", rot: "2.5deg" },
+  { img: g3Img, caption: "Scooter days", rot: "-2deg" },
+  { img: g4Img, caption: "Kite season", rot: "3deg" },
+  { img: g5Img, caption: "The ring!", rot: "-2.5deg" },
+  { img: g6Img, caption: "Forever starts here", rot: "2deg" },
 ];
 
 export function App() {
@@ -421,22 +425,22 @@ export function App() {
                   </p>
                   <GoldDivider />
 
-                  <div className="relative mt-6 w-full max-w-5xl pt-5">
+                  <div className="relative mt-6 w-full max-w-6xl pt-5">
                     <div className="absolute top-2 inset-x-0 h-0.5 bg-[#5A3828]/50" />
-                    <div className="grid grid-cols-4 gap-5">
+                    <div className="grid grid-cols-6 gap-4">
                       {MEMORIES.map((m) => (
                         <figure
                           key={m.caption}
                           style={{ transform: `rotate(${m.rot})` }}
-                          className="relative rounded-md border border-[#E5D5BE] bg-white p-2.5 pb-4 text-center shadow-lg"
+                          className="relative rounded-md border border-[#E5D5BE] bg-white p-2 pb-3 text-center shadow-lg"
                         >
-                          <span className="mx-auto -mt-5 mb-2 block h-4 w-2 rounded-xs bg-[#B88A44]" />
+                          <span className="mx-auto -mt-4 mb-1.5 block h-3.5 w-2 rounded-xs bg-[#B88A44]" />
                           <img
                             src={m.img}
                             alt={m.caption}
                             className="aspect-square w-full rounded-xs object-cover"
                           />
-                          <figcaption className="mt-2 font-script text-2xl text-[#7A1C2A]">
+                          <figcaption className="mt-1.5 font-script text-xl text-[#7A1C2A]">
                             {m.caption}
                           </figcaption>
                         </figure>
