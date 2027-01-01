@@ -1,18 +1,18 @@
 import { useEffect, useRef, useState, type FormEvent } from "react";
 import { Calendar, Heart, MapPin, MessageCircle, Pause, Phone, Play, RotateCcw, X } from "lucide-react";
-import ganeshaImg from "./assets/invitima/ganesha.webp";
-import streetImg from "./assets/invitima/street.webp";
-import roomImg from "./assets/invitima/room.webp";
-import brideImg from "./assets/invitima/bride.webp";
-import groomImg from "./assets/invitima/groom.webp";
-import hallImg from "./assets/invitima/hall.webp";
-import mandapImg from "./assets/invitima/mandap.webp";
-import g1Img from "./assets/invitima/gallery/g1.webp";
-import g2Img from "./assets/invitima/gallery/g2.webp";
-import g3Img from "./assets/invitima/gallery/g3.webp";
-import g4Img from "./assets/invitima/gallery/g4.webp";
-import g5Img from "./assets/invitima/gallery/g5.webp";
-import g6Img from "./assets/invitima/gallery/g6.webp";
+import ganeshaImg from "./assets/ganesha.jpg";
+import streetImg from "./assets/street.jpg";
+import roomImg from "./assets/room.jpg";
+import brideImg from "./assets/bride.jpg";
+import groomImg from "./assets/groom.jpg";
+import hallImg from "./assets/hall.jpg";
+import mandapImg from "./assets/mandap.jpg";
+import g1Img from "./assets/m-chai.jpg";
+import g2Img from "./assets/m-hawamahal.jpg";
+import g3Img from "./assets/m-scooter.jpg";
+import g4Img from "./assets/m-kites.jpg";
+import g5Img from "./assets/m-proposal.jpg";
+import g6Img from "./assets/m-forever.jpg";
 import { weddingData, type Side, type WishItem } from "./data/wedding";
 import { FloralVineBorder, GoldDivider, MarigoldGarlandRow } from "./components/Ornamental";
 import { ScratchDateCard } from "./components/ScratchDateCard";
@@ -22,7 +22,7 @@ const MEMORIES = [
   { img: g2Img, caption: "Pink City walks", rot: "2.5deg" },
   { img: g3Img, caption: "Scooter days", rot: "-2deg" },
   { img: g4Img, caption: "Kite season", rot: "3deg" },
-  { img: g5Img, caption: "The ring!", rot: "-2.5deg" },
+  { img: g5Img, caption: "The proposal!", rot: "-2.5deg" },
   { img: g6Img, caption: "Forever starts here", rot: "2deg" },
 ];
 
@@ -803,7 +803,7 @@ export function App() {
                 rows={3}
                 value={wishMsg}
                 onChange={(e) => setWishMsg(e.target.value)}
-                placeholder="Write your blessing for Rahul & Priya..."
+                placeholder="Write your blessing for Kavya & Rohan..."
                 className="w-full rounded-lg border border-[#B88A44]/50 bg-white px-3 py-2 font-garamond text-base outline-none focus:border-[#7A1C2A]"
               />
               <button
